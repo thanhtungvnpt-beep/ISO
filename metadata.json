@@ -1,0 +1,6 @@
+{
+  "name": "OOS ISO – ISO VENDOR MANAGEMENT PRO",
+  "description": "Hệ thống quản lý tập trung tình trạng tuân thủ tiêu chuẩn ISO, đánh giá Audit, điểm không phù hợp (NC), hành động khắc phục (CAPA) và hồ sơ tài liệu của các nhà máy Vendor thuộc Outsourcing Group.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
